@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Informativa sulla privacy · Nodo</title>
+<style>
+:root{--bg:#F2F2F7;--card:#FFFFFF;--fg:#1C1C1E;--muted:#6C6C70;--line:#D8D8DD;--accent:#0B6E6E;--sos:#C4001A;--mark:#FFF1A8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#000000;--card:#1C1C1E;--fg:#F2F2F7;--muted:#AEAEB2;--line:#38383A;--accent:#5CC8C2;--sos:#FF6961;--mark:#5C4B00;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:44rem;margin:0 auto;padding-top:max(28px,env(safe-area-inset-top));padding-bottom:max(48px,env(safe-area-inset-bottom));padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px}
+.brand{display:flex;align-items:center;gap:9px;color:var(--fg);text-decoration:none;font-weight:600}
+.brand svg{width:28px;height:28px;color:var(--accent)}
+.lang{font-size:15px;color:var(--accent);text-decoration:none;padding:8px 0}
+h1{font-size:30px;line-height:1.15;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+.date{color:var(--muted);font-size:15px;margin:0 0 22px}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 22px 18px}
+h2{font-size:19px;line-height:1.3;margin:24px 0 8px;text-wrap:balance}
+p,li{max-width:65ch;overflow-wrap:anywhere}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:1.3em}
+li{margin:0 0 6px}
+a{color:var(--accent);text-underline-offset:2px}
+code{font:15px ui-monospace,SFMono-Regular,Menlo,monospace}
+mark{background:var(--mark);color:inherit;border-radius:4px;padding:0 3px}
+nav{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:20px;font-size:15px}
+nav a{text-decoration:none;padding:6px 0}
+.sos{margin:18px 0 0;font-size:15px;color:var(--muted)}
+.sos strong{color:var(--sos)}
+</style></head>
+<body><div class="wrap">
+<header><a class="brand" href="../"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 21c5 0 6-10 12-10 4 0 4 6 1 6s-4-6 1-8 9 3 10 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Nodo</span></a><a class="lang" href="../en/privacy/" hreflang="en">English</a></header>
+<h1>Informativa sulla privacy</h1>
+<p class="date">Ultimo aggiornamento: 02/12/2026</p>
+<article>
+<p>Nodo è un'app per iPhone che aiuta a mettere in fila i pensieri nei momenti difficili di tutti i giorni. È costruita per non sapere niente di te: <strong>non c'è un account, non c'è un server di Nodo, e quello che scrivi non lascia mai il telefono.</strong> Anche le risposte nascono sul telefono.</p>
+<h2>1. Chi è il titolare</h2>
+<p>Riccardo Matrone, Roma. Contatto: <a href="mailto:nodo.supporto@gmail.com">nodo.supporto@gmail.com</a>.</p>
+<p>In pratica Nodo non raccoglie dati personali: non riceviamo nulla di quello che fai nell'app. Questa informativa spiega che cosa resta sul tuo telefono e quali collegamenti a internet fa l'app.</p>
+<h2>2. Che cosa resta sul telefono</h2>
+<p>Sessioni, diario, mappe del nodo, prove, note che chiedi a Nodo di ricordare, nome o soprannome, preferenze di lettura e di blocco, modello scelto.</p>
+<ul><li>Sono in un file cifrato (AES-256-GCM) dentro l'app; la chiave sta nel Portachiavi di iOS, con la protezione dati "fino al primo sblocco".</li><li>Entrano nei <strong>backup cifrati</strong> di iCloud o del computer, così li ritrovi se cambi telefono. In un backup del computer non cifrato il file c'è ma non si apre su un altro telefono, perché la chiave non viene trasferita.</li><li>Noi non ne abbiamo copia e non possiamo recuperarli.</li><li>Li cancelli quando vuoi da <strong>Tu → Cancella tutti i dati</strong>, o disinstallando l'app.</li></ul>
+<h2>3. Le risposte di Nodo</h2>
+<p>Le risposte le scrive un modello di intelligenza artificiale <strong>sul telefono</strong>:</p>
+<ul><li><strong>Apple Intelligence</strong> (Apple Foundation Models), se il tuo iPhone la supporta ed è attiva. Il modello gira sul dispositivo; Apple non riceve le conversazioni per questo uso.</li><li>oppure il <strong>modello di Nodo</strong> che scegli di scaricare.</li></ul>
+<p>In entrambi i casi il testo della conversazione non viene inviato a nessuno.</p>
+<h2>4. Gli unici collegamenti a internet</h2>
+<ul><li><strong>Scaricare un modello</strong>, solo quando lo chiedi tu da <strong>Tu → Modelli e spazio</strong>, con la dimensione indicata prima. Il telefono scarica i file da <a href="https://huggingface.co">huggingface.co</a>. Come ogni download, quel servizio vede l'indirizzo IP e il momento della richiesta; non riceve niente di quello che scrivi. Sulla rete cellulare l'app chiede prima.</li><li><strong>Link che apri tu</strong> (questa informativa, i termini, i siti delle linee di aiuto): si aprono nel browser.</li><li><strong>App Store</strong>: aggiornamenti e, se un giorno ci sarà un abbonamento, acquisti gestiti da Apple.</li></ul>
+<p>Niente analisi del comportamento, pubblicità, tracciamento, cookie, profilazione. L'app non carica caratteri, script o immagini da servizi di terzi.</p>
+<h2>5. Voce, Face ID</h2>
+<ul><li><strong>Ascolta</strong> usa la sintesi vocale di iOS sul telefono.</li><li><strong>Dettatura</strong> usa il riconoscimento vocale di Apple <strong>solo sul dispositivo</strong>; se il riconoscimento locale in italiano non c'è, il microfono non compare.</li><li><strong>Blocco</strong> con Face ID, Touch ID o codice: l'autenticazione avviene tutta nel telefono.</li></ul>
+<h2>6. Età</h2>
+<p>Nodo è per persone maggiorenni. 132/2025 sull'intelligenza artificiale.</p>
+<h2>7. I tuoi diritti</h2>
+<p>Hai i diritti previsti dagli artt. 15-22 del GDPR. Poiché non trattiamo dati che ti riguardano, tutto è già nelle tue mani nell'app. Per domande: <a href="mailto:nodo.supporto@gmail.com">nodo.supporto@gmail.com</a>. Puoi proporre reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">www.garanteprivacy.it</a>).</p>
+<h2>8. In caso di emergenza</h2>
+<p>Nodo non è un servizio di emergenza. Se sei in pericolo chiama il <strong>112</strong>. I numeri di aiuto sono nell'app, sempre visibili e gratuiti, anche senza rete e anche con l'app bloccata.</p>
+</article>
+<nav><a href="../privacy/">Privacy</a><a href="../termini/">Termini d'uso</a></nav>
+<p class="sos">Nodo non è un servizio di emergenza. Se sei in pericolo chiama il <strong>112</strong>.</p>
+</div></body></html>

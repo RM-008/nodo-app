@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Nodo</title>
+<style>
+:root{--bg:#F2F2F7;--card:#FFFFFF;--fg:#1C1C1E;--muted:#6C6C70;--line:#D8D8DD;--accent:#0B6E6E;--sos:#C4001A;--mark:#FFF1A8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#000000;--card:#1C1C1E;--fg:#F2F2F7;--muted:#AEAEB2;--line:#38383A;--accent:#5CC8C2;--sos:#FF6961;--mark:#5C4B00;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:44rem;margin:0 auto;padding-top:max(28px,env(safe-area-inset-top));padding-bottom:max(48px,env(safe-area-inset-bottom));padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px}
+.brand{display:flex;align-items:center;gap:9px;color:var(--fg);text-decoration:none;font-weight:600}
+.brand svg{width:28px;height:28px;color:var(--accent)}
+.lang{font-size:15px;color:var(--accent);text-decoration:none;padding:8px 0}
+h1{font-size:30px;line-height:1.15;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+.date{color:var(--muted);font-size:15px;margin:0 0 22px}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 22px 18px}
+h2{font-size:19px;line-height:1.3;margin:24px 0 8px;text-wrap:balance}
+p,li{max-width:65ch;overflow-wrap:anywhere}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:1.3em}
+li{margin:0 0 6px}
+a{color:var(--accent);text-underline-offset:2px}
+code{font:15px ui-monospace,SFMono-Regular,Menlo,monospace}
+mark{background:var(--mark);color:inherit;border-radius:4px;padding:0 3px}
+nav{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:20px;font-size:15px}
+nav a{text-decoration:none;padding:6px 0}
+.sos{margin:18px 0 0;font-size:15px;color:var(--muted)}
+.sos strong{color:var(--sos)}
+</style></head>
+<body><div class="wrap">
+<header><span class="brand"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 21c5 0 6-10 12-10 4 0 4 6 1 6s-4-6 1-8 9 3 10 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Nodo</span></span></header>
+<h1>Nodo</h1>
+<p class="date">App per iPhone che aiuta a mettere in fila i pensieri nei momenti difficili di tutti i giorni. Senza account: quello che scrivi resta sul telefono.</p>
+<article><h2>Documenti</h2><ul><li><a href="privacy/">Informativa sulla privacy</a></li><li><a href="termini/">Termini d'uso</a></li><li><a href="en/privacy/" hreflang="en">Privacy Policy (English)</a></li><li><a href="en/terms/" hreflang="en">Terms of Use (English)</a></li></ul></article>
+<p class="sos">Nodo non è un servizio di emergenza. Se sei in pericolo chiama il <strong>112</strong>.</p>
+</div></body></html>
